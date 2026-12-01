@@ -1,6 +1,6 @@
 # Fares Mahmoud | Digital Business Card
 
-A single-page digital business card for Fares Mahmoud, Web Developer.
+A single-page digital business card for Fares Mahmoud, AI-Assisted Developer.
 
 **Live demo:** https://faresdief.github.io/Fares-mahmoud-profile/
 
